@@ -9,26 +9,28 @@
   }
   
   body {
-    margin: 0;
-    padding: 0;
-    background: white;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
   }
   
-  body > div {
-    display: none !important;
+  body * {
+    visibility: hidden;
+  }
+  
+  #printable-content,
+  #printable-content * {
+    visibility: visible;
   }
   
   #printable-content {
-    display: block !important;
-    margin: 0 !important;
-    padding: 3mm !important;
-    border: none !important;
-    background: white !important;
-    page-break-after: avoid;
-  }
-  
-  #printable-content > div {
-    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    margin: 0;
+    padding: 3mm;
+    border: none;
+    background: white;
   }
   
   #printable-content p {
