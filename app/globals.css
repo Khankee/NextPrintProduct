@@ -3,11 +3,6 @@
 @tailwind utilities;
 
 @media print {
-  @page {
-    size: 58mm 40mm;
-    margin: 0;
-  }
-  
   * {
     margin: 0;
     padding: 0;
@@ -17,62 +12,38 @@
     background: white;
     margin: 0;
     padding: 0;
+    width: 58mm;
+    height: 40mm;
   }
   
-  body > * {
-    display: none !important;
+  h1,
+  label,
+  input,
+  button,
+  .mt-8 {
+    display: none;
   }
   
   #printable-content {
-    display: block !important;
-    visibility: visible !important;
-    margin: 0 !important;
-    padding: 3mm !important;
-    border: none !important;
-    background: white !important;
-    width: 100% !important;
-    max-width: 52mm !important;
-    height: auto !important;
-  }
-  
-  #printable-content > * {
-    display: block !important;
-  }
-  
-  #printable-content .text-center {
-    display: block !important;
-  }
-  
-  #printable-content .space-y-3 {
-    display: block !important;
-  }
-  
-  #printable-content .space-y-3 > div {
-    display: block !important;
-    margin: 2mm 0 !important;
+    display: block;
+    margin: 0;
+    padding: 5mm 3mm;
+    border: none;
+    background: white;
+    width: 52mm;
+    height: 30mm;
   }
   
   #printable-content p {
-    font-size: 11pt !important;
-    line-height: 1.3 !important;
-    color: black !important;
-    text-align: center !important;
-    margin: 1mm 0 !important;
-    padding: 0 !important;
+    font-size: 11pt;
+    line-height: 1.4;
+    color: #000;
+    margin: 3mm 0;
+    text-align: center;
   }
   
-  #printable-content .text-sm {
-    font-size: 9pt !important;
-    margin-bottom: 1mm !important;
-  }
-  
-  #printable-content .text-lg {
-    font-size: 12pt !important;
-    font-weight: bold !important;
-  }
-  
-  #printable-content .text-2xl {
-    font-size: 14pt !important;
-    font-weight: bold !important;
+  @page {
+    margin: 0;
+    size: auto;
   }
 }
