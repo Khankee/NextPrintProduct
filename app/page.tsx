@@ -15,13 +15,13 @@ export default function Home() {
       <div className="max-w-md mx-auto">
         <div className="bg-white rounded-lg shadow-md p-8">
           <h1 className="text-3xl font-bold text-gray-900 mb-8 text-center">
-            Product Printer
+            Принтер этикеток
           </h1>
           
           <div className="space-y-6">
             <div>
               <label htmlFor="productName" className="block text-sm font-medium text-gray-700 mb-2">
-                Product Name
+                Названия
               </label>
               <input
                 type="text"
@@ -29,13 +29,13 @@ export default function Home() {
                 value={productName}
                 onChange={(e) => setProductName(e.target.value)}
                 className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none"
-                placeholder="Enter product name"
+                placeholder="Введите название товара"
               />
             </div>
 
             <div>
               <label htmlFor="price" className="block text-sm font-medium text-gray-700 mb-2">
-                Price (KZT)
+                Цена (KZT)
               </label>
               <input
                 type="number"
@@ -43,7 +43,7 @@ export default function Home() {
                 value={price}
                 onChange={(e) => setPrice(e.target.value)}
                 className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none"
-                placeholder="Enter price"
+                placeholder="Введите цену"
               />
             </div>
 
@@ -52,7 +52,7 @@ export default function Home() {
               disabled={!productName || !price}
               className="w-full bg-blue-600 text-white py-3 px-4 rounded-md font-medium hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 disabled:bg-gray-400 disabled:cursor-not-allowed transition-colors"
             >
-              Print Product Label
+              Печать этикетки
             </button>
           </div>
 
