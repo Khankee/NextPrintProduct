@@ -58,16 +58,15 @@ export default function Home() {
 
           <div id="printable-content" className="mt-8 p-6 border-2 border-dashed border-gray-300 rounded-lg print:border-solid print:border-black">
             <div className="text-center">
-              <h2 className="text-xl font-bold text-gray-900 mb-4">Product Information</h2>
               <div className="space-y-3">
                 <div>
-                  <p className="text-sm text-gray-600 mb-1">Product Name:</p>
+                  <p className="text-sm text-gray-600 mb-1">Названия:</p>
                   <p className="text-lg font-semibold text-gray-900">
                     {productName || '---'}
                   </p>
                 </div>
                 <div>
-                  <p className="text-sm text-gray-600 mb-1">Price:</p>
+                  <p className="text-sm text-gray-600 mb-1">Цена:</p>
                   <p className="text-2xl font-bold text-gray-900">
                     {price ? `${price} KZT` : '---'}
                   </p>
