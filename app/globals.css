@@ -3,47 +3,50 @@
 @tailwind utilities;
 
 @media print {
-  * {
+  body {
     margin: 0;
     padding: 0;
+    background: white;
   }
   
-  body {
-    background: white;
-    margin: 0;
-    padding: 0;
-    width: 58mm;
-    height: 40mm;
+  body > div:not(#printable-content) {
+    display: none !important;
   }
   
   h1,
   label,
   input,
-  button,
-  .mt-8 {
-    display: none;
+  button {
+    display: none !important;
   }
   
   #printable-content {
-    display: block;
-    margin: 0;
-    padding: 5mm 3mm;
-    border: none;
-    background: white;
-    width: 52mm;
-    height: 30mm;
+    display: block !important;
+    position: static !important;
+    visibility: visible !important;
+    margin: 0 !important;
+    padding: 3mm !important;
+    border: none !important;
+    background: white !important;
+    width: auto !important;
+    height: auto !important;
+  }
+  
+  #printable-content * {
+    display: block !important;
+    margin: 2mm 0 !important;
+    padding: 0 !important;
   }
   
   #printable-content p {
-    font-size: 11pt;
-    line-height: 1.4;
-    color: #000;
-    margin: 3mm 0;
-    text-align: center;
+    font-size: 12pt !important;
+    font-weight: normal !important;
+    line-height: 1.3 !important;
+    color: black !important;
+    text-align: center !important;
   }
   
   @page {
     margin: 0;
-    size: auto;
   }
 }
