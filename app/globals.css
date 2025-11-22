@@ -13,7 +13,6 @@
     margin: 0;
     padding: 0;
     width: 58mm;
-    height: 40mm;
   }
   
   h1,
@@ -27,19 +26,46 @@
   #printable-content {
     display: block;
     margin: 0;
-    padding: 5mm 3mm;
+    padding: 2mm 2mm;
     border: none;
     background: white;
-    width: 52mm;
-    height: 30mm;
+    width: 54mm;
+  }
+  
+  #printable-content .text-center {
+    display: block;
+  }
+  
+  #printable-content .space-y-3 {
+    display: block;
+  }
+  
+  #printable-content .space-y-3 > div {
+    display: block;
+    margin: 1mm 0;
   }
   
   #printable-content p {
-    font-size: 11pt;
-    line-height: 1.4;
+    font-size: 9pt;
+    line-height: 1.2;
     color: #000;
-    margin: 3mm 0;
+    margin: 0.5mm 0;
     text-align: center;
+  }
+  
+  #printable-content .text-sm {
+    font-size: 7pt;
+    margin-bottom: 0.5mm;
+  }
+  
+  #printable-content .text-lg {
+    font-size: 10pt;
+    font-weight: bold;
+  }
+  
+  #printable-content .text-2xl {
+    font-size: 12pt;
+    font-weight: bold;
   }
   
   @page {
