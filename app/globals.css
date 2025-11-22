@@ -12,6 +12,8 @@
     background: white;
     margin: 0;
     padding: 0;
+    width: 58mm;
+    height: 40mm;
   }
   
   h1,
@@ -28,18 +30,20 @@
     padding: 5mm 3mm;
     border: none;
     background: white;
+    width: 52mm;
+    height: 30mm;
   }
   
   #printable-content p {
-    font-size: 12pt;
-    line-height: 1.5;
+    font-size: 11pt;
+    line-height: 1.4;
     color: #000;
-    margin: 4mm 0;
+    margin: 3mm 0;
     text-align: center;
   }
   
   @page {
-    size: 58mm 40mm;
     margin: 0;
+    size: auto;
   }
 }
