@@ -4,14 +4,15 @@
 
 @media print {
   @page {
-    size: 58mm 40mm;
     margin: 0;
   }
   
+  html,
   body {
     margin: 0 !important;
     padding: 0 !important;
     background: white !important;
+    height: 100%;
   }
   
   body * {
@@ -27,25 +28,32 @@
     position: absolute;
     left: 0;
     top: 0;
+    width: 100%;
+    max-width: 58mm;
     margin: 0;
-    padding: 3mm;
-    border: none;
+    padding: 2mm;
+    border: none !important;
     background: white;
+    box-sizing: border-box;
   }
   
   #printable-content p {
-    font-size: 10pt;
-    line-height: 1.3;
+    font-size: 9pt;
+    line-height: 1.2;
     color: black;
-    margin: 2mm 0;
+    margin: 1mm 0;
     text-align: center;
   }
   
   #printable-content .text-sm {
-    font-size: 8pt;
+    font-size: 7pt;
   }
   
-  #printable-content .text-lg,
+  #printable-content .text-lg {
+    font-size: 10pt;
+    font-weight: bold;
+  }
+  
   #printable-content .text-2xl {
     font-size: 11pt;
     font-weight: bold;
