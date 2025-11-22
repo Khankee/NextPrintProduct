@@ -80,12 +80,8 @@ export default function Home() {
       </div>
 
       <div id="print-root" className="hidden">
-        <div className="text-center">
-          <p className="label">Названия:</p>
-          <p className="value">{productName}</p>
-          <p className="label">Цена:</p>
-          <p className="price">{price} KZT</p>
-        </div>
+        <p className="name">{productName}</p>
+        <p className="price">{price} KZT</p>
       </div>
     </>
   );
