@@ -15,48 +15,64 @@
   
   body {
     background: white;
-    width: 58mm;
-    height: 40mm;
+    margin: 0;
+    padding: 0;
   }
   
-  body > div {
-    display: none;
+  body > * {
+    display: none !important;
   }
   
   #printable-content {
-    display: block;
-    margin: 0;
-    padding: 4mm 3mm;
-    border: none;
-    background: white;
-    width: 52mm;
+    display: block !important;
+    visibility: visible !important;
+    margin: 0 !important;
+    padding: 3mm !important;
+    border: none !important;
+    background: white !important;
+    width: 100% !important;
+    max-width: 52mm !important;
+    height: auto !important;
+  }
+  
+  #printable-content > * {
+    display: block !important;
   }
   
   #printable-content .text-center {
-    display: block;
+    display: block !important;
+  }
+  
+  #printable-content .space-y-3 {
+    display: block !important;
   }
   
   #printable-content .space-y-3 > div {
-    display: block;
-    margin: 3mm 0;
+    display: block !important;
+    margin: 2mm 0 !important;
   }
   
   #printable-content p {
-    font-size: 11pt;
-    line-height: 1.4;
-    color: black;
-    text-align: center;
-    margin: 1mm 0;
+    font-size: 11pt !important;
+    line-height: 1.3 !important;
+    color: black !important;
+    text-align: center !important;
+    margin: 1mm 0 !important;
+    padding: 0 !important;
   }
   
   #printable-content .text-sm {
-    font-size: 9pt;
-    margin-bottom: 1mm;
+    font-size: 9pt !important;
+    margin-bottom: 1mm !important;
   }
   
-  #printable-content .text-lg,
+  #printable-content .text-lg {
+    font-size: 12pt !important;
+    font-weight: bold !important;
+  }
+  
   #printable-content .text-2xl {
-    font-size: 13pt;
-    font-weight: bold;
+    font-size: 14pt !important;
+    font-weight: bold !important;
   }
 }
